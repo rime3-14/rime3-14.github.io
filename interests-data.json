@@ -159,11 +159,6 @@
       "group": 1
     },
     {
-      "id": "Flamingo Estate",
-      "label": "Flamingo Estate",
-      "group": 1
-    },
-    {
       "id": "OEM",
       "label": "OEM",
       "group": 1
@@ -557,7 +552,8 @@
     {
       "id": "Arthur Rimbaud",
       "label": "Arthur Rimbaud",
-      "group": 6
+      "group": 6,
+      "note": "Poetry, intensity, and the remaking of perception."
     },
     {
       "id": "Anne Carson",
@@ -656,11 +652,6 @@
     {
       "id": "A24",
       "label": "A24",
-      "group": 7
-    },
-    {
-      "id": "Lost",
-      "label": "Lost",
       "group": 7
     },
     {
@@ -994,33 +985,9 @@
       "group": 10
     },
     {
-      "id": "The Swan, No. 1",
-      "label": "The Swan, No. 1",
-      "group": 7,
-      "url": "../art/"
-    },
-    {
-      "id": "Four Darks in Red",
-      "label": "Four Darks in Red",
-      "group": 7,
-      "url": "../art/"
-    },
-    {
-      "id": "Blue Monochrome",
-      "label": "Blue Monochrome",
-      "group": 7,
-      "url": "../art/"
-    },
-    {
       "id": "Yves Klein",
       "label": "Yves Klein",
       "group": 7
-    },
-    {
-      "id": "Female Artist (Artistin)",
-      "label": "Female Artist (Artistin)",
-      "group": 7,
-      "url": "../art/"
     },
     {
       "id": "Ernst Ludwig Kirchner",
@@ -1028,21 +995,9 @@
       "group": 7
     },
     {
-      "id": "Dante et Virgile",
-      "label": "Dante et Virgile",
-      "group": 7,
-      "url": "../art/"
-    },
-    {
       "id": "William Bouguereau",
       "label": "William Bouguereau",
       "group": 7
-    },
-    {
-      "id": "The Cyclops",
-      "label": "The Cyclops",
-      "group": 7,
-      "url": "../art/"
     },
     {
       "id": "Odilon Redon",
@@ -1050,21 +1005,9 @@
       "group": 7
     },
     {
-      "id": "The Sun",
-      "label": "The Sun",
-      "group": 7,
-      "url": "../art/"
-    },
-    {
       "id": "Edvard Munch",
       "label": "Edvard Munch",
       "group": 7
-    },
-    {
-      "id": "The Monk by the Sea",
-      "label": "The Monk by the Sea",
-      "group": 7,
-      "url": "../art/"
     },
     {
       "id": "Caspar David Friedrich",
@@ -1072,27 +1015,9 @@
       "group": 7
     },
     {
-      "id": "Man Grieving over a Dead Deer",
-      "label": "Man Grieving over a Dead Deer",
-      "group": 7,
-      "url": "../art/"
-    },
-    {
       "id": "George Minne",
       "label": "George Minne",
       "group": 7
-    },
-    {
-      "id": "Ochre and Red on Red",
-      "label": "Ochre and Red on Red",
-      "group": 7,
-      "url": "../art/"
-    },
-    {
-      "id": "Vir Heroicus Sublimis",
-      "label": "Vir Heroicus Sublimis",
-      "group": 7,
-      "url": "../art/"
     },
     {
       "id": "Barnett Newman",
@@ -1100,51 +1025,9 @@
       "group": 7
     },
     {
-      "id": "Victoire de Samothrace",
-      "label": "Victoire de Samothrace",
-      "group": 7,
-      "url": "../art/"
-    },
-    {
-      "id": "What a Human Being Is",
-      "label": "What a Human Being Is",
-      "group": 7,
-      "url": "../art/"
-    },
-    {
-      "id": "No. 5/No. 22",
-      "label": "No. 5/No. 22",
-      "group": 7,
-      "url": "../art/"
-    },
-    {
-      "id": "Pietà",
-      "label": "Pietà",
-      "group": 7,
-      "url": "../art/"
-    },
-    {
       "id": "Michelangelo",
       "label": "Michelangelo",
       "group": 7
-    },
-    {
-      "id": "Icarus (Icare)",
-      "label": "Icarus (Icare)",
-      "group": 7,
-      "url": "../art/"
-    },
-    {
-      "id": "Nike of Samothrace",
-      "label": "Nike of Samothrace",
-      "group": 7,
-      "url": "../art/"
-    },
-    {
-      "id": "Stańczyk",
-      "label": "Stańczyk",
-      "group": 7,
-      "url": "../art/"
     },
     {
       "id": "Jan Matejko",
@@ -1152,32 +1035,14 @@
       "group": 7
     },
     {
-      "id": "The Persistence of Memory",
-      "label": "The Persistence of Memory",
-      "group": 7,
-      "url": "../art/"
-    },
-    {
       "id": "Salvador Dalí",
       "label": "Salvador Dalí",
       "group": 7
     },
     {
-      "id": "Le fils de l’homme",
-      "label": "Le fils de l’homme",
-      "group": 7,
-      "url": "../art/"
-    },
-    {
       "id": "René Magritte",
       "label": "René Magritte",
       "group": 7
-    },
-    {
-      "id": "Rothko Chapel",
-      "label": "Rothko Chapel",
-      "group": 7,
-      "url": "../art/"
     },
     {
       "id": "Colour",
@@ -1192,7 +1057,8 @@
     {
       "id": "Surrealism",
       "label": "Surrealism",
-      "group": 7
+      "group": 7,
+      "note": "Dreams, unexpected associations, and the uncanny; Symbolism is one thread of influence."
     },
     {
       "id": "Memory",
@@ -1233,9 +1099,10 @@
     },
     {
       "id": "Dune",
-      "label": "Dune",
+      "label": "Dune / Herbert’s universe",
       "group": 6,
-      "url": "../books/"
+      "url": "../books/",
+      "note": "Frank Herbert’s universe: ecology, empire, prophecy, and power."
     },
     {
       "id": "Frank Herbert",
@@ -1258,7 +1125,9 @@
       "id": "Antigone",
       "label": "Antigone",
       "group": 6,
-      "url": "../books/"
+      "url": "https://mason.gmu.edu/~lsmithg/ahegel.htm",
+      "note": "An especially important book to me, in both Sophocles’ and Jean Anouilh’s versions. Conscience, refusal, and the collision of obligations.",
+      "important": true
     },
     {
       "id": "Sophocles",
@@ -1313,32 +1182,8 @@
       "url": "../essays/"
     },
     {
-      "id": "Cricket Guest",
-      "label": "Cricket Guest",
-      "group": 6,
-      "url": "../essays/"
-    },
-    {
-      "id": "Henrik Karlsson",
-      "label": "Henrik Karlsson",
-      "group": 6,
-      "url": "../essays/"
-    },
-    {
       "id": "J. C. R. Licklider",
       "label": "J. C. R. Licklider",
-      "group": 2,
-      "url": "../essays/"
-    },
-    {
-      "id": "Anna Borges",
-      "label": "Anna Borges",
-      "group": 6,
-      "url": "../essays/"
-    },
-    {
-      "id": "Jacob Falkovich",
-      "label": "Jacob Falkovich",
       "group": 2,
       "url": "../essays/"
     },
@@ -1626,22 +1471,6 @@
       }
     },
     {
-      "id": "Georges Perec",
-      "label": "Georges Perec",
-      "group": 6,
-      "note": "On my want-to-read shelf: An Attempt at Exhausting a Place in Paris.",
-      "url": "https://www.goodreads.com/book/show/7902560-an-attempt-at-exhausting-a-place-in-paris",
-      "readingSource": {
-        "shelf": "to-read",
-        "books": [
-          {
-            "title": "An Attempt at Exhausting a Place in Paris",
-            "url": "https://www.goodreads.com/book/show/7902560-an-attempt-at-exhausting-a-place-in-paris"
-          }
-        ]
-      }
-    },
-    {
       "id": "Maira Kalman",
       "label": "Maira Kalman",
       "group": 7,
@@ -1653,38 +1482,6 @@
           {
             "title": "Women Holding Things: A Moving Art Book About Exploring the Profound in Everyday Life",
             "url": "https://www.goodreads.com/book/show/60194116-women-holding-things"
-          }
-        ]
-      }
-    },
-    {
-      "id": "Madeline Miller",
-      "label": "Madeline Miller",
-      "group": 6,
-      "note": "On my want-to-read shelf: Circe.",
-      "url": "https://www.goodreads.com/book/show/35959740-circe",
-      "readingSource": {
-        "shelf": "to-read",
-        "books": [
-          {
-            "title": "Circe",
-            "url": "https://www.goodreads.com/book/show/35959740-circe"
-          }
-        ]
-      }
-    },
-    {
-      "id": "Stephen Fry",
-      "label": "Stephen Fry",
-      "group": 6,
-      "note": "On my want-to-read shelf: Troy.",
-      "url": "https://www.goodreads.com/book/show/53443339-troy",
-      "readingSource": {
-        "shelf": "to-read",
-        "books": [
-          {
-            "title": "Troy",
-            "url": "https://www.goodreads.com/book/show/53443339-troy"
           }
         ]
       }
@@ -1738,22 +1535,6 @@
       }
     },
     {
-      "id": "Hermann Hesse",
-      "label": "Hermann Hesse",
-      "group": 6,
-      "note": "On my want-to-read shelf: Demian: Die Geschichte von Emil Sinclairs Jugend.",
-      "url": "https://www.goodreads.com/book/show/24861.Demian",
-      "readingSource": {
-        "shelf": "to-read",
-        "books": [
-          {
-            "title": "Demian: Die Geschichte von Emil Sinclairs Jugend",
-            "url": "https://www.goodreads.com/book/show/24861.Demian"
-          }
-        ]
-      }
-    },
-    {
       "id": "Elena Ferrante",
       "label": "Elena Ferrante",
       "group": 6,
@@ -1790,38 +1571,6 @@
       }
     },
     {
-      "id": "Warsan Shire",
-      "label": "Warsan Shire",
-      "group": 6,
-      "note": "On my want-to-read shelf: Teaching My Mother How to Give Birth.",
-      "url": "https://www.goodreads.com/book/show/13376363-teaching-my-mother-how-to-give-birth",
-      "readingSource": {
-        "shelf": "to-read",
-        "books": [
-          {
-            "title": "Teaching My Mother How to Give Birth",
-            "url": "https://www.goodreads.com/book/show/13376363-teaching-my-mother-how-to-give-birth"
-          }
-        ]
-      }
-    },
-    {
-      "id": "Ocean Vuong",
-      "label": "Ocean Vuong",
-      "group": 6,
-      "note": "On my want-to-read shelf: On Earth We're Briefly Gorgeous.",
-      "url": "https://www.goodreads.com/book/show/41880609-on-earth-we-re-briefly-gorgeous",
-      "readingSource": {
-        "shelf": "to-read",
-        "books": [
-          {
-            "title": "On Earth We're Briefly Gorgeous",
-            "url": "https://www.goodreads.com/book/show/41880609-on-earth-we-re-briefly-gorgeous"
-          }
-        ]
-      }
-    },
-    {
       "id": "Daphne du Maurier",
       "label": "Daphne du Maurier",
       "group": 6,
@@ -1837,38 +1586,6 @@
           {
             "title": "Rebecca",
             "url": "https://www.goodreads.com/book/show/636993.Rebecca"
-          }
-        ]
-      }
-    },
-    {
-      "id": "Matthew Lewis",
-      "label": "Matthew Lewis",
-      "group": 6,
-      "note": "On my want-to-read shelf: The Monk.",
-      "url": "https://www.goodreads.com/book/show/93157.The_Monk",
-      "readingSource": {
-        "shelf": "to-read",
-        "books": [
-          {
-            "title": "The Monk",
-            "url": "https://www.goodreads.com/book/show/93157.The_Monk"
-          }
-        ]
-      }
-    },
-    {
-      "id": "Olga Ravn",
-      "label": "Olga Ravn",
-      "group": 6,
-      "note": "On my want-to-read shelf: The Employees.",
-      "url": "https://www.goodreads.com/book/show/53780642-the-employees",
-      "readingSource": {
-        "shelf": "to-read",
-        "books": [
-          {
-            "title": "The Employees",
-            "url": "https://www.goodreads.com/book/show/53780642-the-employees"
           }
         ]
       }
@@ -1890,54 +1607,6 @@
       }
     },
     {
-      "id": "Cixin Liu",
-      "label": "Cixin Liu",
-      "group": 6,
-      "note": "On my want-to-read shelf: The Three-Body Problem.",
-      "url": "https://www.goodreads.com/book/show/20518872-the-three-body-problem",
-      "readingSource": {
-        "shelf": "to-read",
-        "books": [
-          {
-            "title": "The Three-Body Problem",
-            "url": "https://www.goodreads.com/book/show/20518872-the-three-body-problem"
-          }
-        ]
-      }
-    },
-    {
-      "id": "Ray Kurzweil",
-      "label": "Ray Kurzweil",
-      "group": 2,
-      "note": "On my want-to-read shelf: The Singularity is Near: When Humans Transcend Biology.",
-      "url": "https://www.goodreads.com/book/show/83518.The_Singularity_is_Near",
-      "readingSource": {
-        "shelf": "to-read",
-        "books": [
-          {
-            "title": "The Singularity is Near: When Humans Transcend Biology",
-            "url": "https://www.goodreads.com/book/show/83518.The_Singularity_is_Near"
-          }
-        ]
-      }
-    },
-    {
-      "id": "Jacqueline Harpman",
-      "label": "Jacqueline Harpman",
-      "group": 6,
-      "note": "On my want-to-read shelf: I Who Have Never Known Men.",
-      "url": "https://www.goodreads.com/book/show/11996.I_Who_Have_Never_Known_Men",
-      "readingSource": {
-        "shelf": "to-read",
-        "books": [
-          {
-            "title": "I Who Have Never Known Men",
-            "url": "https://www.goodreads.com/book/show/11996.I_Who_Have_Never_Known_Men"
-          }
-        ]
-      }
-    },
-    {
       "id": "Yukio Mishima",
       "label": "Yukio Mishima",
       "group": 6,
@@ -1952,6 +1621,383 @@
           }
         ]
       }
+    },
+    {
+      "id": "Haruki Murakami",
+      "label": "Haruki Murakami",
+      "group": 6
+    },
+    {
+      "id": "Osamu Dazai",
+      "label": "Osamu Dazai",
+      "group": 6
+    },
+    {
+      "id": "Charles Baudelaire",
+      "label": "Charles Baudelaire",
+      "group": 6
+    },
+    {
+      "id": "Galactic scales",
+      "label": "Galactic scales",
+      "group": 6,
+      "note": "Civilisations, deep time, and possible futures on a scale beyond an individual life."
+    },
+    {
+      "id": "World-building",
+      "label": "World-building",
+      "group": 6
+    },
+    {
+      "id": "Ecology",
+      "label": "Ecology",
+      "group": 10
+    },
+    {
+      "id": "Complex characters",
+      "label": "Complex characters",
+      "group": 6
+    },
+    {
+      "id": "Disturbing themes",
+      "label": "Disturbing themes",
+      "group": 6
+    },
+    {
+      "id": "Depressing books",
+      "label": "Depressing books",
+      "group": 6,
+      "note": "Bleak worlds, melancholy, and the books that stay under your skin."
+    },
+    {
+      "id": "Absurd worlds",
+      "label": "Absurd worlds",
+      "group": 6
+    },
+    {
+      "id": "I Have No Mouth, and I Must Scream",
+      "label": "I Have No Mouth, and I Must Scream",
+      "group": 6,
+      "note": "Harlan Ellison’s story: machine power, suffering, and the loss of human agency."
+    },
+    {
+      "id": "Gödel, Escher, Bach",
+      "label": "Gödel, Escher, Bach",
+      "group": 6,
+      "note": "Douglas Hofstadter’s book: patterns, self-reference, formal systems, and the emergence of mind."
+    },
+    {
+      "id": "Self-reference",
+      "label": "Self-reference",
+      "group": 3
+    },
+    {
+      "id": "Formal systems",
+      "label": "Formal systems",
+      "group": 3
+    },
+    {
+      "id": "The MANIAC",
+      "label": "The MANIAC",
+      "group": 6,
+      "note": "Benjamín Labatut’s novel: mathematical brilliance, von Neumann, and the unsettling trajectory of machine intelligence."
+    },
+    {
+      "id": "The Singularity Is Near",
+      "label": "The Singularity Is Near",
+      "group": 6,
+      "note": "Ray Kurzweil’s book, as a thread into technological change and imagined human futures."
+    },
+    {
+      "id": "Discontent",
+      "label": "Discontent",
+      "group": 6,
+      "note": "Beatriz Serrano’s novel: work, dissatisfaction, and the absurdity of everyday life.",
+      "url": "https://www.penguinrandomhouse.com/books/776051/discontent-by-beatriz-serrano/9798217006762/"
+    },
+    {
+      "id": "The Employees",
+      "label": "The Employees",
+      "group": 6,
+      "note": "Olga Ravn’s novel: work, mysterious objects, and the unstable boundary between human and nonhuman.",
+      "url": "https://www.ndbooks.com/book/the-employees/"
+    },
+    {
+      "id": "The Three-Body Problem",
+      "label": "The Three-Body Problem",
+      "group": 6,
+      "note": "Cixin Liu’s novel: contact, cosmic uncertainty, and humanity’s place in a much larger universe."
+    },
+    {
+      "id": "Foundation",
+      "label": "Foundation",
+      "group": 6,
+      "note": "Isaac Asimov’s imagined future: civilisation, collapse, prediction, and historical scale."
+    },
+    {
+      "id": "On Being Ill",
+      "label": "On Being Ill",
+      "group": 6,
+      "note": "Virginia Woolf’s essay on illness, perception, and the difficulty of putting bodily experience into words."
+    },
+    {
+      "id": "L’Amie prodigieuse",
+      "label": "L’Amie prodigieuse",
+      "group": 6,
+      "note": "Elena Ferrante: friendship, ambition, class, and the lives that shape one another."
+    },
+    {
+      "id": "The Queer Art of Failure",
+      "label": "The Queer Art of Failure",
+      "group": 6,
+      "note": "Jack Halberstam’s book: failure as a way to question inherited ideas of success."
+    },
+    {
+      "id": "Hamlet",
+      "label": "Hamlet",
+      "group": 6,
+      "note": "Shakespeare: thought, hesitation, grief, and action."
+    },
+    {
+      "id": "Visceral poetry",
+      "label": "Visceral poetry",
+      "group": 6,
+      "note": "Guttural, bodily, raw: poetry felt as sound and sensation as much as meaning."
+    },
+    {
+      "id": "Antigone — Sophocles",
+      "label": "Antigone — Sophocles",
+      "group": 6,
+      "note": "Family obligation, civic authority, and competing ethical claims."
+    },
+    {
+      "id": "Antigone — Jean Anouilh",
+      "label": "Antigone — Jean Anouilh",
+      "group": 6,
+      "note": "Anouilh’s reworking: refusal, compromise, and what it costs to say no."
+    },
+    {
+      "id": "Antigonick",
+      "label": "Antigonick",
+      "group": 6,
+      "note": "Anne Carson’s reimagining of Sophocles’ Antigone."
+    },
+    {
+      "id": "Tragedy",
+      "label": "Tragedy",
+      "group": 6
+    },
+    {
+      "id": "Ethical conflict",
+      "label": "Ethical conflict",
+      "group": 4,
+      "note": "Hegel’s reading of Antigone places competing ethical claims, rather than simple good and evil, at the centre of tragedy.",
+      "url": "https://mason.gmu.edu/~lsmithg/ahegel.htm"
+    },
+    {
+      "id": "Refusal & resistance",
+      "label": "Refusal & resistance",
+      "group": 4
+    },
+    {
+      "id": "Transhumanism",
+      "label": "Transhumanism",
+      "group": 10
+    },
+    {
+      "id": "Human–computer merging",
+      "label": "Human–computer merging",
+      "group": 10,
+      "note": "The boundary between tools that extend us and technologies that become part of us."
+    },
+    {
+      "id": "Hard problem of consciousness",
+      "label": "Hard problem of consciousness",
+      "group": 10,
+      "note": "Why and how physical processes are accompanied by subjective experience."
+    },
+    {
+      "id": "Contemplation",
+      "label": "Contemplation",
+      "group": 1
+    },
+    {
+      "id": "Fashion as a window to society",
+      "label": "Fashion as a window to society",
+      "group": 1,
+      "note": "Clothing as a way of reading class, identity, aspiration, and historical change."
+    },
+    {
+      "id": "AI safety",
+      "label": "AI safety",
+      "group": 2,
+      "note": "A growing part of my life: how to understand powerful AI systems, make them safer, and think seriously about where they are headed.",
+      "important": true
+    },
+    {
+      "id": "Research",
+      "label": "Research",
+      "group": 2
+    },
+    {
+      "id": "AGI",
+      "label": "AGI",
+      "group": 2,
+      "note": "Artificial general intelligence: capabilities, limits, and possible consequences."
+    },
+    {
+      "id": "Future of humanity",
+      "label": "Future of humanity",
+      "group": 2
+    },
+    {
+      "id": "Machine intelligence",
+      "label": "Machine intelligence",
+      "group": 2
+    },
+    {
+      "id": "Alignment",
+      "label": "Alignment",
+      "group": 2,
+      "note": "How the behaviour of AI systems relates to human intentions and values."
+    },
+    {
+      "id": "Interpretability",
+      "label": "Interpretability",
+      "group": 2,
+      "note": "Trying to understand the mechanisms inside learned systems."
+    },
+    {
+      "id": "Evaluation",
+      "label": "Evaluation",
+      "group": 2,
+      "note": "Understanding capabilities, limitations, and failure modes."
+    },
+    {
+      "id": "AI & mathematics",
+      "label": "AI & mathematics",
+      "group": 2,
+      "note": "What can AI discover, prove, or help us understand? A connection to open-ended mathematical research, not a claim that every linked problem is solved."
+    },
+    {
+      "id": "Proof & verification",
+      "label": "Proof & verification",
+      "group": 3,
+      "note": "Finding an argument, checking it, and understanding why it works."
+    },
+    {
+      "id": "Ilya Sutskever",
+      "label": "Ilya Sutskever",
+      "group": 2,
+      "url": "https://ssi.inc/"
+    },
+    {
+      "id": "Levent Alpöge",
+      "label": "Levent Alpöge",
+      "group": 2,
+      "note": "Mathematics and AI research.",
+      "url": "https://alpo.ge/"
+    },
+    {
+      "id": "Accelerationism",
+      "label": "Accelerationism",
+      "group": 4,
+      "note": "Questions about technological and social acceleration, its promises, and its costs."
+    },
+    {
+      "id": "Stagnation",
+      "label": "Stagnation",
+      "group": 4
+    },
+    {
+      "id": "Modernity",
+      "label": "Modernity",
+      "group": 4
+    },
+    {
+      "id": "Impressionism",
+      "label": "Impressionism",
+      "group": 7
+    },
+    {
+      "id": "Fauvism",
+      "label": "Fauvism",
+      "group": 7
+    },
+    {
+      "id": "Expressionism",
+      "label": "Expressionism",
+      "group": 7
+    },
+    {
+      "id": "Abstract expressionism",
+      "label": "Abstract expressionism",
+      "group": 7
+    },
+    {
+      "id": "Colour field painting",
+      "label": "Colour field painting",
+      "group": 7
+    },
+    {
+      "id": "Spiritual abstraction",
+      "label": "Spiritual abstraction",
+      "group": 7
+    },
+    {
+      "id": "Symbolism",
+      "label": "Symbolism",
+      "group": 7
+    },
+    {
+      "id": "Romanticism",
+      "label": "Romanticism",
+      "group": 7
+    },
+    {
+      "id": "Academic painting",
+      "label": "Academic painting",
+      "group": 7
+    },
+    {
+      "id": "History painting",
+      "label": "History painting",
+      "group": 7
+    },
+    {
+      "id": "Renaissance",
+      "label": "Renaissance",
+      "group": 7
+    },
+    {
+      "id": "Nouveau réalisme",
+      "label": "Nouveau réalisme",
+      "group": 7
+    },
+    {
+      "id": "The Strokes",
+      "label": "The Strokes",
+      "group": 8
+    },
+    {
+      "id": "Geese",
+      "label": "Geese",
+      "group": 8
+    },
+    {
+      "id": "Mitski",
+      "label": "Mitski",
+      "group": 8
+    },
+    {
+      "id": "Rap as poetry",
+      "label": "Rap as poetry",
+      "group": 8
+    },
+    {
+      "id": "Dream pop",
+      "label": "Dream pop",
+      "group": 8
     }
   ],
   "edges": [
@@ -2053,11 +2099,6 @@
     [
       "Design & objects",
       "Mediums",
-      "part of this corner"
-    ],
-    [
-      "Design & objects",
-      "Flamingo Estate",
       "part of this corner"
     ],
     [
@@ -2456,11 +2497,6 @@
       "part of this corner"
     ],
     [
-      "Art & cinema",
-      "Lost",
-      "part of this corner"
-    ],
-    [
       "Music",
       "Rock",
       "an association"
@@ -2673,11 +2709,6 @@
     [
       "Design",
       "Objects as a concept",
-      "an association"
-    ],
-    [
-      "Objects as a concept",
-      "Flamingo Estate",
       "an association"
     ],
     [
@@ -2998,11 +3029,6 @@
     [
       "Cinema",
       "A24",
-      "an association"
-    ],
-    [
-      "Cinema",
-      "Lost",
       "an association"
     ],
     [
@@ -3472,62 +3498,7 @@
     ],
     [
       "Art & cinema",
-      "The Swan, No. 1",
-      "an association"
-    ],
-    [
-      "Art",
-      "The Swan, No. 1",
-      "an association"
-    ],
-    [
-      "Hilma af Klint",
-      "The Swan, No. 1",
-      "an association"
-    ],
-    [
-      "Art & cinema",
-      "Four Darks in Red",
-      "an association"
-    ],
-    [
-      "Art",
-      "Four Darks in Red",
-      "an association"
-    ],
-    [
-      "Mark Rothko",
-      "Four Darks in Red",
-      "an association"
-    ],
-    [
-      "Art & cinema",
-      "Blue Monochrome",
-      "an association"
-    ],
-    [
-      "Art",
-      "Blue Monochrome",
-      "an association"
-    ],
-    [
-      "Art & cinema",
       "Yves Klein",
-      "an association"
-    ],
-    [
-      "Yves Klein",
-      "Blue Monochrome",
-      "an association"
-    ],
-    [
-      "Art & cinema",
-      "Female Artist (Artistin)",
-      "an association"
-    ],
-    [
-      "Art",
-      "Female Artist (Artistin)",
       "an association"
     ],
     [
@@ -3536,38 +3507,8 @@
       "an association"
     ],
     [
-      "Ernst Ludwig Kirchner",
-      "Female Artist (Artistin)",
-      "an association"
-    ],
-    [
-      "Art & cinema",
-      "Dante et Virgile",
-      "an association"
-    ],
-    [
-      "Art",
-      "Dante et Virgile",
-      "an association"
-    ],
-    [
       "Art & cinema",
       "William Bouguereau",
-      "an association"
-    ],
-    [
-      "William Bouguereau",
-      "Dante et Virgile",
-      "an association"
-    ],
-    [
-      "Art & cinema",
-      "The Cyclops",
-      "an association"
-    ],
-    [
-      "Art",
-      "The Cyclops",
       "an association"
     ],
     [
@@ -3576,38 +3517,8 @@
       "an association"
     ],
     [
-      "Odilon Redon",
-      "The Cyclops",
-      "an association"
-    ],
-    [
-      "Art & cinema",
-      "The Sun",
-      "an association"
-    ],
-    [
-      "Art",
-      "The Sun",
-      "an association"
-    ],
-    [
       "Art & cinema",
       "Edvard Munch",
-      "an association"
-    ],
-    [
-      "Edvard Munch",
-      "The Sun",
-      "an association"
-    ],
-    [
-      "Art & cinema",
-      "The Monk by the Sea",
-      "an association"
-    ],
-    [
-      "Art",
-      "The Monk by the Sea",
       "an association"
     ],
     [
@@ -3616,53 +3527,8 @@
       "an association"
     ],
     [
-      "Caspar David Friedrich",
-      "The Monk by the Sea",
-      "an association"
-    ],
-    [
-      "Art & cinema",
-      "Man Grieving over a Dead Deer",
-      "an association"
-    ],
-    [
-      "Art",
-      "Man Grieving over a Dead Deer",
-      "an association"
-    ],
-    [
       "Art & cinema",
       "George Minne",
-      "an association"
-    ],
-    [
-      "George Minne",
-      "Man Grieving over a Dead Deer",
-      "an association"
-    ],
-    [
-      "Art & cinema",
-      "Ochre and Red on Red",
-      "an association"
-    ],
-    [
-      "Art",
-      "Ochre and Red on Red",
-      "an association"
-    ],
-    [
-      "Mark Rothko",
-      "Ochre and Red on Red",
-      "an association"
-    ],
-    [
-      "Art & cinema",
-      "Vir Heroicus Sublimis",
-      "an association"
-    ],
-    [
-      "Art",
-      "Vir Heroicus Sublimis",
       "an association"
     ],
     [
@@ -3671,108 +3537,8 @@
       "an association"
     ],
     [
-      "Barnett Newman",
-      "Vir Heroicus Sublimis",
-      "an association"
-    ],
-    [
-      "Art & cinema",
-      "Victoire de Samothrace",
-      "an association"
-    ],
-    [
-      "Art",
-      "Victoire de Samothrace",
-      "an association"
-    ],
-    [
-      "Yves Klein",
-      "Victoire de Samothrace",
-      "an association"
-    ],
-    [
-      "Art & cinema",
-      "What a Human Being Is",
-      "an association"
-    ],
-    [
-      "Art",
-      "What a Human Being Is",
-      "an association"
-    ],
-    [
-      "Hilma af Klint",
-      "What a Human Being Is",
-      "an association"
-    ],
-    [
-      "Art & cinema",
-      "No. 5/No. 22",
-      "an association"
-    ],
-    [
-      "Art",
-      "No. 5/No. 22",
-      "an association"
-    ],
-    [
-      "Mark Rothko",
-      "No. 5/No. 22",
-      "an association"
-    ],
-    [
-      "Art & cinema",
-      "Pietà",
-      "an association"
-    ],
-    [
-      "Art",
-      "Pietà",
-      "an association"
-    ],
-    [
       "Art & cinema",
       "Michelangelo",
-      "an association"
-    ],
-    [
-      "Michelangelo",
-      "Pietà",
-      "an association"
-    ],
-    [
-      "Art & cinema",
-      "Icarus (Icare)",
-      "an association"
-    ],
-    [
-      "Art",
-      "Icarus (Icare)",
-      "an association"
-    ],
-    [
-      "Henri Matisse",
-      "Icarus (Icare)",
-      "an association"
-    ],
-    [
-      "Art & cinema",
-      "Nike of Samothrace",
-      "an association"
-    ],
-    [
-      "Art",
-      "Nike of Samothrace",
-      "an association"
-    ],
-    [
-      "Art & cinema",
-      "Stańczyk",
-      "an association"
-    ],
-    [
-      "Art",
-      "Stańczyk",
       "an association"
     ],
     [
@@ -3781,63 +3547,13 @@
       "an association"
     ],
     [
-      "Jan Matejko",
-      "Stańczyk",
-      "an association"
-    ],
-    [
-      "Art & cinema",
-      "The Persistence of Memory",
-      "an association"
-    ],
-    [
-      "Art",
-      "The Persistence of Memory",
-      "an association"
-    ],
-    [
       "Art & cinema",
       "Salvador Dalí",
       "an association"
     ],
     [
-      "Salvador Dalí",
-      "The Persistence of Memory",
-      "an association"
-    ],
-    [
-      "Art & cinema",
-      "Le fils de l’homme",
-      "an association"
-    ],
-    [
-      "Art",
-      "Le fils de l’homme",
-      "an association"
-    ],
-    [
       "Art & cinema",
       "René Magritte",
-      "an association"
-    ],
-    [
-      "René Magritte",
-      "Le fils de l’homme",
-      "an association"
-    ],
-    [
-      "Art & cinema",
-      "Rothko Chapel",
-      "an association"
-    ],
-    [
-      "Art",
-      "Rothko Chapel",
-      "an association"
-    ],
-    [
-      "Mark Rothko",
-      "Rothko Chapel",
       "an association"
     ],
     [
@@ -3878,56 +3594,6 @@
     [
       "Colour",
       "Yves Klein",
-      "an association"
-    ],
-    [
-      "The sublime",
-      "The Monk by the Sea",
-      "an association"
-    ],
-    [
-      "The sublime",
-      "Vir Heroicus Sublimis",
-      "an association"
-    ],
-    [
-      "Surrealism",
-      "Le fils de l’homme",
-      "an association"
-    ],
-    [
-      "Surrealism",
-      "The Persistence of Memory",
-      "an association"
-    ],
-    [
-      "Memory",
-      "The Persistence of Memory",
-      "an association"
-    ],
-    [
-      "Myths",
-      "The Cyclops",
-      "an association"
-    ],
-    [
-      "Myths",
-      "Icarus (Icare)",
-      "an association"
-    ],
-    [
-      "Deer",
-      "Man Grieving over a Dead Deer",
-      "an association"
-    ],
-    [
-      "Sadness",
-      "Man Grieving over a Dead Deer",
-      "an association"
-    ],
-    [
-      "Sainthood",
-      "Pietà",
       "an association"
     ],
     [
@@ -4131,28 +3797,8 @@
       "an association"
     ],
     [
-      "Literature",
-      "Cricket Guest",
-      "an association"
-    ],
-    [
-      "Literature",
-      "Henrik Karlsson",
-      "an association"
-    ],
-    [
       "Technology",
       "J. C. R. Licklider",
-      "an association"
-    ],
-    [
-      "Literature",
-      "Anna Borges",
-      "an association"
-    ],
-    [
-      "Technology",
-      "Jacob Falkovich",
       "an association"
     ],
     [
@@ -4306,26 +3952,6 @@
       "from my essay collection"
     ],
     [
-      "Cricket Guest",
-      "Writing",
-      "from my essay collection"
-    ],
-    [
-      "Cricket Guest",
-      "Objects as a concept",
-      "from my essay collection"
-    ],
-    [
-      "Henrik Karlsson",
-      "Writing",
-      "from my essay collection"
-    ],
-    [
-      "Henrik Karlsson",
-      "Attention",
-      "from my essay collection"
-    ],
-    [
       "Sam Altman",
       "Learning",
       "from my essay collection"
@@ -4338,26 +3964,6 @@
     [
       "J. C. R. Licklider",
       "Human–computer symbiosis",
-      "from my essay collection"
-    ],
-    [
-      "Anna Borges",
-      "Writing",
-      "from my essay collection"
-    ],
-    [
-      "Anna Borges",
-      "Sadness",
-      "from my essay collection"
-    ],
-    [
-      "Jacob Falkovich",
-      "Agency",
-      "from my essay collection"
-    ],
-    [
-      "Jacob Falkovich",
-      "Learning",
       "from my essay collection"
     ],
     [
@@ -4646,26 +4252,6 @@
       "a reading association"
     ],
     [
-      "Literature",
-      "Georges Perec",
-      "a reading association"
-    ],
-    [
-      "Georges Perec",
-      "Attention",
-      "a reading association"
-    ],
-    [
-      "Georges Perec",
-      "Literature of attention",
-      "a reading association"
-    ],
-    [
-      "Georges Perec",
-      "Objects as a concept",
-      "a reading association"
-    ],
-    [
       "Art & cinema",
       "Maira Kalman",
       "a reading association"
@@ -4693,36 +4279,6 @@
     [
       "Anne Carson",
       "Antigone",
-      "a reading association"
-    ],
-    [
-      "Literature",
-      "Madeline Miller",
-      "a reading association"
-    ],
-    [
-      "Madeline Miller",
-      "Myth retellings",
-      "a reading association"
-    ],
-    [
-      "Madeline Miller",
-      "Myths",
-      "a reading association"
-    ],
-    [
-      "Literature",
-      "Stephen Fry",
-      "a reading association"
-    ],
-    [
-      "Stephen Fry",
-      "Myth retellings",
-      "a reading association"
-    ],
-    [
-      "Stephen Fry",
-      "Achilles",
       "a reading association"
     ],
     [
@@ -4772,21 +4328,6 @@
     ],
     [
       "Literature",
-      "Hermann Hesse",
-      "a reading association"
-    ],
-    [
-      "Hermann Hesse",
-      "Identity",
-      "a reading association"
-    ],
-    [
-      "Hermann Hesse",
-      "Meaning",
-      "a reading association"
-    ],
-    [
-      "Literature",
       "Elena Ferrante",
       "a reading association"
     ],
@@ -4817,36 +4358,6 @@
     ],
     [
       "Literature",
-      "Warsan Shire",
-      "a reading association"
-    ],
-    [
-      "Warsan Shire",
-      "Poetry",
-      "a reading association"
-    ],
-    [
-      "Warsan Shire",
-      "Identity",
-      "a reading association"
-    ],
-    [
-      "Literature",
-      "Ocean Vuong",
-      "a reading association"
-    ],
-    [
-      "Ocean Vuong",
-      "Poetry",
-      "a reading association"
-    ],
-    [
-      "Ocean Vuong",
-      "Memory",
-      "a reading association"
-    ],
-    [
-      "Literature",
       "Daphne du Maurier",
       "a reading association"
     ],
@@ -4858,41 +4369,6 @@
     [
       "Daphne du Maurier",
       "Memory",
-      "a reading association"
-    ],
-    [
-      "Literature",
-      "Matthew Lewis",
-      "a reading association"
-    ],
-    [
-      "Matthew Lewis",
-      "Gothic literature",
-      "a reading association"
-    ],
-    [
-      "Matthew Lewis",
-      "Sainthood",
-      "a reading association"
-    ],
-    [
-      "Literature",
-      "Olga Ravn",
-      "a reading association"
-    ],
-    [
-      "Olga Ravn",
-      "Science fiction",
-      "a reading association"
-    ],
-    [
-      "Olga Ravn",
-      "Consciousness",
-      "a reading association"
-    ],
-    [
-      "Olga Ravn",
-      "Alienation",
       "a reading association"
     ],
     [
@@ -4913,61 +4389,6 @@
     [
       "Isaac Asimov",
       "Speculative futures",
-      "a reading association"
-    ],
-    [
-      "Literature",
-      "Cixin Liu",
-      "a reading association"
-    ],
-    [
-      "Cixin Liu",
-      "Science fiction",
-      "a reading association"
-    ],
-    [
-      "Cixin Liu",
-      "Speculative futures",
-      "a reading association"
-    ],
-    [
-      "Technology",
-      "Ray Kurzweil",
-      "a reading association"
-    ],
-    [
-      "Ray Kurzweil",
-      "AI development",
-      "a reading association"
-    ],
-    [
-      "Ray Kurzweil",
-      "Speculative futures",
-      "a reading association"
-    ],
-    [
-      "Ray Kurzweil",
-      "Genetics",
-      "a reading association"
-    ],
-    [
-      "Literature",
-      "Jacqueline Harpman",
-      "a reading association"
-    ],
-    [
-      "Jacqueline Harpman",
-      "Science fiction",
-      "a reading association"
-    ],
-    [
-      "Jacqueline Harpman",
-      "Freedom",
-      "a reading association"
-    ],
-    [
-      "Jacqueline Harpman",
-      "Meaning",
       "a reading association"
     ],
     [
@@ -5074,6 +4495,1901 @@
       "Speculative futures",
       "Science fiction",
       "a reading association"
+    ],
+    [
+      "Literature",
+      "Haruki Murakami",
+      ""
+    ],
+    [
+      "Haruki Murakami",
+      "Surrealism",
+      ""
+    ],
+    [
+      "Haruki Murakami",
+      "Alienation",
+      ""
+    ],
+    [
+      "Haruki Murakami",
+      "Music",
+      ""
+    ],
+    [
+      "Haruki Murakami",
+      "Complex characters",
+      ""
+    ],
+    [
+      "Literature",
+      "Osamu Dazai",
+      ""
+    ],
+    [
+      "Osamu Dazai",
+      "Alienation",
+      ""
+    ],
+    [
+      "Osamu Dazai",
+      "Depressing books",
+      ""
+    ],
+    [
+      "Osamu Dazai",
+      "Identity",
+      ""
+    ],
+    [
+      "Osamu Dazai",
+      "Complex characters",
+      ""
+    ],
+    [
+      "Literature",
+      "Charles Baudelaire",
+      ""
+    ],
+    [
+      "Charles Baudelaire",
+      "Poetry",
+      ""
+    ],
+    [
+      "Charles Baudelaire",
+      "Beauty",
+      ""
+    ],
+    [
+      "Charles Baudelaire",
+      "Modernity",
+      ""
+    ],
+    [
+      "Charles Baudelaire",
+      "Visceral poetry",
+      ""
+    ],
+    [
+      "Dune",
+      "Galactic scales",
+      ""
+    ],
+    [
+      "Dune",
+      "World-building",
+      ""
+    ],
+    [
+      "Dune",
+      "Ecology",
+      ""
+    ],
+    [
+      "Dune",
+      "Power",
+      ""
+    ],
+    [
+      "Dune",
+      "Great narratives",
+      ""
+    ],
+    [
+      "Literature",
+      "Galactic scales",
+      ""
+    ],
+    [
+      "Galactic scales",
+      "Science fiction",
+      ""
+    ],
+    [
+      "Galactic scales",
+      "Speculative futures",
+      ""
+    ],
+    [
+      "Galactic scales",
+      "Future of humanity",
+      ""
+    ],
+    [
+      "Galactic scales",
+      "The sublime",
+      ""
+    ],
+    [
+      "Galactic scales",
+      "World-building",
+      ""
+    ],
+    [
+      "Literature",
+      "World-building",
+      ""
+    ],
+    [
+      "World-building",
+      "Great narratives",
+      ""
+    ],
+    [
+      "World-building",
+      "Myths",
+      ""
+    ],
+    [
+      "World-building",
+      "Design",
+      ""
+    ],
+    [
+      "Life & mind",
+      "Ecology",
+      ""
+    ],
+    [
+      "Ecology",
+      "Life",
+      ""
+    ],
+    [
+      "Ecology",
+      "Metabolism",
+      ""
+    ],
+    [
+      "Ecology",
+      "Future of humanity",
+      ""
+    ],
+    [
+      "Literature",
+      "Complex characters",
+      ""
+    ],
+    [
+      "Complex characters",
+      "Crime and Punishment",
+      ""
+    ],
+    [
+      "Complex characters",
+      "The Brothers Karamazov",
+      ""
+    ],
+    [
+      "Complex characters",
+      "Anna Karenina",
+      ""
+    ],
+    [
+      "Complex characters",
+      "Hamlet",
+      ""
+    ],
+    [
+      "Complex characters",
+      "Desire",
+      ""
+    ],
+    [
+      "Complex characters",
+      "Ethics",
+      ""
+    ],
+    [
+      "Literature",
+      "Disturbing themes",
+      ""
+    ],
+    [
+      "Disturbing themes",
+      "Gothic literature",
+      ""
+    ],
+    [
+      "Disturbing themes",
+      "Alienation",
+      ""
+    ],
+    [
+      "Disturbing themes",
+      "Mortality",
+      ""
+    ],
+    [
+      "Disturbing themes",
+      "I Have No Mouth, and I Must Scream",
+      ""
+    ],
+    [
+      "Disturbing themes",
+      "The Employees",
+      ""
+    ],
+    [
+      "Literature",
+      "Depressing books",
+      ""
+    ],
+    [
+      "Depressing books",
+      "Sadness",
+      ""
+    ],
+    [
+      "Depressing books",
+      "The absurd",
+      ""
+    ],
+    [
+      "Depressing books",
+      "Alienation",
+      ""
+    ],
+    [
+      "Depressing books",
+      "Mortality",
+      ""
+    ],
+    [
+      "The absurd",
+      "Absurd worlds",
+      ""
+    ],
+    [
+      "The absurd",
+      "Meaning",
+      ""
+    ],
+    [
+      "The absurd",
+      "Alienation",
+      ""
+    ],
+    [
+      "Literature",
+      "Absurd worlds",
+      ""
+    ],
+    [
+      "Absurd worlds",
+      "Franz Kafka",
+      ""
+    ],
+    [
+      "Absurd worlds",
+      "Albert Camus",
+      ""
+    ],
+    [
+      "Absurd worlds",
+      "Samuel Beckett",
+      ""
+    ],
+    [
+      "Absurd worlds",
+      "Discontent",
+      ""
+    ],
+    [
+      "Absurd worlds",
+      "The Employees",
+      ""
+    ],
+    [
+      "Literature",
+      "I Have No Mouth, and I Must Scream",
+      ""
+    ],
+    [
+      "I Have No Mouth, and I Must Scream",
+      "Science fiction",
+      ""
+    ],
+    [
+      "I Have No Mouth, and I Must Scream",
+      "Machine intelligence",
+      ""
+    ],
+    [
+      "I Have No Mouth, and I Must Scream",
+      "AI safety",
+      ""
+    ],
+    [
+      "I Have No Mouth, and I Must Scream",
+      "Consciousness",
+      ""
+    ],
+    [
+      "Literature",
+      "Gödel, Escher, Bach",
+      ""
+    ],
+    [
+      "Gödel, Escher, Bach",
+      "Consciousness",
+      ""
+    ],
+    [
+      "Gödel, Escher, Bach",
+      "Self-reference",
+      ""
+    ],
+    [
+      "Gödel, Escher, Bach",
+      "Formal systems",
+      ""
+    ],
+    [
+      "Gödel, Escher, Bach",
+      "Machine intelligence",
+      ""
+    ],
+    [
+      "Gödel, Escher, Bach",
+      "Art",
+      ""
+    ],
+    [
+      "Gödel, Escher, Bach",
+      "Music",
+      ""
+    ],
+    [
+      "Mathematics",
+      "Self-reference",
+      ""
+    ],
+    [
+      "Self-reference",
+      "Russell’s paradox",
+      ""
+    ],
+    [
+      "Self-reference",
+      "Feedback loops",
+      ""
+    ],
+    [
+      "Self-reference",
+      "Consciousness",
+      ""
+    ],
+    [
+      "Self-reference",
+      "Abstraction",
+      ""
+    ],
+    [
+      "Mathematics",
+      "Formal systems",
+      ""
+    ],
+    [
+      "Formal systems",
+      "Syntax",
+      ""
+    ],
+    [
+      "Formal systems",
+      "Turing machine",
+      ""
+    ],
+    [
+      "Formal systems",
+      "Theoretical CS",
+      ""
+    ],
+    [
+      "Formal systems",
+      "Proof & verification",
+      ""
+    ],
+    [
+      "Literature",
+      "The MANIAC",
+      ""
+    ],
+    [
+      "The MANIAC",
+      "Von Neumann architecture",
+      ""
+    ],
+    [
+      "The MANIAC",
+      "Machine intelligence",
+      ""
+    ],
+    [
+      "The MANIAC",
+      "Ethics",
+      ""
+    ],
+    [
+      "The MANIAC",
+      "AI development",
+      ""
+    ],
+    [
+      "Literature",
+      "The Singularity Is Near",
+      ""
+    ],
+    [
+      "The Singularity Is Near",
+      "Transhumanism",
+      ""
+    ],
+    [
+      "The Singularity Is Near",
+      "Human–computer merging",
+      ""
+    ],
+    [
+      "The Singularity Is Near",
+      "AGI",
+      ""
+    ],
+    [
+      "The Singularity Is Near",
+      "Future of humanity",
+      ""
+    ],
+    [
+      "Literature",
+      "Discontent",
+      ""
+    ],
+    [
+      "Discontent",
+      "Alienation",
+      ""
+    ],
+    [
+      "Discontent",
+      "Satire",
+      ""
+    ],
+    [
+      "Discontent",
+      "Social class",
+      ""
+    ],
+    [
+      "Literature",
+      "The Employees",
+      ""
+    ],
+    [
+      "The Employees",
+      "Science fiction",
+      ""
+    ],
+    [
+      "The Employees",
+      "Objects as a concept",
+      ""
+    ],
+    [
+      "The Employees",
+      "Consciousness",
+      ""
+    ],
+    [
+      "The Employees",
+      "Alienation",
+      ""
+    ],
+    [
+      "The Employees",
+      "Embodiment",
+      ""
+    ],
+    [
+      "Literature",
+      "The Three-Body Problem",
+      ""
+    ],
+    [
+      "The Three-Body Problem",
+      "Galactic scales",
+      ""
+    ],
+    [
+      "The Three-Body Problem",
+      "Science fiction",
+      ""
+    ],
+    [
+      "The Three-Body Problem",
+      "Future of humanity",
+      ""
+    ],
+    [
+      "Literature",
+      "Foundation",
+      ""
+    ],
+    [
+      "Foundation",
+      "Isaac Asimov",
+      ""
+    ],
+    [
+      "Foundation",
+      "Galactic scales",
+      ""
+    ],
+    [
+      "Foundation",
+      "History",
+      ""
+    ],
+    [
+      "Foundation",
+      "Technocracy",
+      ""
+    ],
+    [
+      "Foundation",
+      "Stagnation",
+      ""
+    ],
+    [
+      "Literature",
+      "On Being Ill",
+      ""
+    ],
+    [
+      "On Being Ill",
+      "Virginia Woolf",
+      ""
+    ],
+    [
+      "On Being Ill",
+      "Embodiment",
+      ""
+    ],
+    [
+      "On Being Ill",
+      "Language & meaning",
+      ""
+    ],
+    [
+      "On Being Ill",
+      "Attention",
+      ""
+    ],
+    [
+      "Literature",
+      "L’Amie prodigieuse",
+      ""
+    ],
+    [
+      "L’Amie prodigieuse",
+      "Elena Ferrante",
+      ""
+    ],
+    [
+      "L’Amie prodigieuse",
+      "Friendship",
+      ""
+    ],
+    [
+      "L’Amie prodigieuse",
+      "Social class",
+      ""
+    ],
+    [
+      "L’Amie prodigieuse",
+      "Identity",
+      ""
+    ],
+    [
+      "L’Amie prodigieuse",
+      "Complex characters",
+      ""
+    ],
+    [
+      "Literature",
+      "The Queer Art of Failure",
+      ""
+    ],
+    [
+      "The Queer Art of Failure",
+      "Jack Halberstam",
+      ""
+    ],
+    [
+      "The Queer Art of Failure",
+      "Trying & failing",
+      ""
+    ],
+    [
+      "The Queer Art of Failure",
+      "Critical theory",
+      ""
+    ],
+    [
+      "The Queer Art of Failure",
+      "Power",
+      ""
+    ],
+    [
+      "The Queer Art of Failure",
+      "Freedom",
+      ""
+    ],
+    [
+      "Literature",
+      "Hamlet",
+      ""
+    ],
+    [
+      "Hamlet",
+      "Classics",
+      ""
+    ],
+    [
+      "Hamlet",
+      "Mortality",
+      ""
+    ],
+    [
+      "Hamlet",
+      "Agency",
+      ""
+    ],
+    [
+      "Hamlet",
+      "Tragedy",
+      ""
+    ],
+    [
+      "Literature",
+      "Visceral poetry",
+      ""
+    ],
+    [
+      "Visceral poetry",
+      "Poetry",
+      ""
+    ],
+    [
+      "Visceral poetry",
+      "Arthur Rimbaud",
+      ""
+    ],
+    [
+      "Visceral poetry",
+      "Embodiment",
+      ""
+    ],
+    [
+      "Visceral poetry",
+      "Language & meaning",
+      ""
+    ],
+    [
+      "Arthur Rimbaud",
+      "Modernism",
+      ""
+    ],
+    [
+      "Arthur Rimbaud",
+      "Charles Baudelaire",
+      ""
+    ],
+    [
+      "Antigone",
+      "Antigone — Sophocles",
+      ""
+    ],
+    [
+      "Antigone",
+      "Antigone — Jean Anouilh",
+      ""
+    ],
+    [
+      "Antigone",
+      "Antigonick",
+      ""
+    ],
+    [
+      "Antigone",
+      "G. W. F. Hegel",
+      ""
+    ],
+    [
+      "Antigone",
+      "Tragedy",
+      ""
+    ],
+    [
+      "Antigone",
+      "Ethical conflict",
+      ""
+    ],
+    [
+      "Antigone",
+      "Refusal & resistance",
+      ""
+    ],
+    [
+      "Antigone",
+      "Myth retellings",
+      ""
+    ],
+    [
+      "Literature",
+      "Antigone — Sophocles",
+      ""
+    ],
+    [
+      "Antigone — Sophocles",
+      "Sophocles",
+      ""
+    ],
+    [
+      "Antigone — Sophocles",
+      "Classics",
+      ""
+    ],
+    [
+      "Antigone — Sophocles",
+      "Ethical conflict",
+      ""
+    ],
+    [
+      "Antigone — Sophocles",
+      "G. W. F. Hegel",
+      ""
+    ],
+    [
+      "Antigone — Sophocles",
+      "Myths",
+      ""
+    ],
+    [
+      "Literature",
+      "Antigone — Jean Anouilh",
+      ""
+    ],
+    [
+      "Antigone — Jean Anouilh",
+      "Refusal & resistance",
+      ""
+    ],
+    [
+      "Antigone — Jean Anouilh",
+      "Freedom",
+      ""
+    ],
+    [
+      "Antigone — Jean Anouilh",
+      "Power",
+      ""
+    ],
+    [
+      "Antigone — Jean Anouilh",
+      "The absurd",
+      ""
+    ],
+    [
+      "Literature",
+      "Antigonick",
+      ""
+    ],
+    [
+      "Antigonick",
+      "Anne Carson",
+      ""
+    ],
+    [
+      "Antigonick",
+      "Poetry",
+      ""
+    ],
+    [
+      "Antigonick",
+      "Myth retellings",
+      ""
+    ],
+    [
+      "Antigonick",
+      "Language & meaning",
+      ""
+    ],
+    [
+      "Literature",
+      "Tragedy",
+      ""
+    ],
+    [
+      "Tragedy",
+      "Classics",
+      ""
+    ],
+    [
+      "Tragedy",
+      "Myths",
+      ""
+    ],
+    [
+      "Tragedy",
+      "Mortality",
+      ""
+    ],
+    [
+      "Tragedy",
+      "Ethical conflict",
+      ""
+    ],
+    [
+      "Philosophy & society",
+      "Ethical conflict",
+      ""
+    ],
+    [
+      "Ethical conflict",
+      "Ethics",
+      ""
+    ],
+    [
+      "Ethical conflict",
+      "G. W. F. Hegel",
+      ""
+    ],
+    [
+      "Ethical conflict",
+      "Freedom",
+      ""
+    ],
+    [
+      "Ethical conflict",
+      "Power",
+      ""
+    ],
+    [
+      "Philosophy & society",
+      "Refusal & resistance",
+      ""
+    ],
+    [
+      "Refusal & resistance",
+      "Freedom",
+      ""
+    ],
+    [
+      "Refusal & resistance",
+      "L’Homme révolté",
+      ""
+    ],
+    [
+      "Refusal & resistance",
+      "Agency",
+      ""
+    ],
+    [
+      "Refusal & resistance",
+      "Power",
+      ""
+    ],
+    [
+      "Life & mind",
+      "Transhumanism",
+      ""
+    ],
+    [
+      "Transhumanism",
+      "Human–computer merging",
+      ""
+    ],
+    [
+      "Transhumanism",
+      "Genetics",
+      ""
+    ],
+    [
+      "Transhumanism",
+      "Future of humanity",
+      ""
+    ],
+    [
+      "Transhumanism",
+      "Embodiment",
+      ""
+    ],
+    [
+      "Life & mind",
+      "Human–computer merging",
+      ""
+    ],
+    [
+      "Human–computer merging",
+      "Human–computer symbiosis",
+      ""
+    ],
+    [
+      "Human–computer merging",
+      "Human–computer interaction",
+      ""
+    ],
+    [
+      "Human–computer merging",
+      "Brain function",
+      ""
+    ],
+    [
+      "Human–computer merging",
+      "Neurons (artificial)",
+      ""
+    ],
+    [
+      "Human–computer merging",
+      "Identity",
+      ""
+    ],
+    [
+      "Life & mind",
+      "Hard problem of consciousness",
+      ""
+    ],
+    [
+      "Hard problem of consciousness",
+      "Consciousness",
+      ""
+    ],
+    [
+      "Hard problem of consciousness",
+      "Machine intelligence",
+      ""
+    ],
+    [
+      "Hard problem of consciousness",
+      "Brain function",
+      ""
+    ],
+    [
+      "Hard problem of consciousness",
+      "Embodiment",
+      ""
+    ],
+    [
+      "Design & objects",
+      "Contemplation",
+      ""
+    ],
+    [
+      "Contemplation",
+      "Attention",
+      ""
+    ],
+    [
+      "Contemplation",
+      "Beauty",
+      ""
+    ],
+    [
+      "Contemplation",
+      "Objects as a concept",
+      ""
+    ],
+    [
+      "Contemplation",
+      "Art",
+      ""
+    ],
+    [
+      "Contemplation",
+      "The sublime",
+      ""
+    ],
+    [
+      "Design & objects",
+      "Fashion as a window to society",
+      ""
+    ],
+    [
+      "Fashion as a window to society",
+      "Fashion",
+      ""
+    ],
+    [
+      "Fashion as a window to society",
+      "Pierre Bourdieu",
+      ""
+    ],
+    [
+      "Fashion as a window to society",
+      "Social class",
+      ""
+    ],
+    [
+      "Fashion as a window to society",
+      "Identity",
+      ""
+    ],
+    [
+      "Fashion as a window to society",
+      "Sociology",
+      ""
+    ],
+    [
+      "Fashion as a window to society",
+      "History",
+      ""
+    ],
+    [
+      "Technology",
+      "AI safety",
+      ""
+    ],
+    [
+      "AI safety",
+      "AI development",
+      ""
+    ],
+    [
+      "AI safety",
+      "Research",
+      ""
+    ],
+    [
+      "AI safety",
+      "AGI",
+      ""
+    ],
+    [
+      "AI safety",
+      "Future of humanity",
+      ""
+    ],
+    [
+      "AI safety",
+      "Alignment",
+      ""
+    ],
+    [
+      "AI safety",
+      "Interpretability",
+      ""
+    ],
+    [
+      "AI safety",
+      "Evaluation",
+      ""
+    ],
+    [
+      "AI safety",
+      "Effective altruism",
+      ""
+    ],
+    [
+      "AI safety",
+      "Ethics",
+      ""
+    ],
+    [
+      "AI safety",
+      "Agency",
+      ""
+    ],
+    [
+      "Technology",
+      "Research",
+      ""
+    ],
+    [
+      "Research",
+      "Hard problems",
+      ""
+    ],
+    [
+      "Research",
+      "Learning",
+      ""
+    ],
+    [
+      "Research",
+      "Discussions",
+      ""
+    ],
+    [
+      "Research",
+      "Updating priors",
+      ""
+    ],
+    [
+      "Research",
+      "AI development",
+      ""
+    ],
+    [
+      "Research",
+      "AI & mathematics",
+      ""
+    ],
+    [
+      "Technology",
+      "AGI",
+      ""
+    ],
+    [
+      "AGI",
+      "Machine intelligence",
+      ""
+    ],
+    [
+      "AGI",
+      "Future of humanity",
+      ""
+    ],
+    [
+      "AGI",
+      "Deep learning",
+      ""
+    ],
+    [
+      "AGI",
+      "Speculative futures",
+      ""
+    ],
+    [
+      "AGI",
+      "Human–computer merging",
+      ""
+    ],
+    [
+      "Technology",
+      "Future of humanity",
+      ""
+    ],
+    [
+      "Future of humanity",
+      "Effective altruism",
+      ""
+    ],
+    [
+      "Future of humanity",
+      "Accelerationism",
+      ""
+    ],
+    [
+      "Future of humanity",
+      "Stagnation",
+      ""
+    ],
+    [
+      "Future of humanity",
+      "Hope?",
+      ""
+    ],
+    [
+      "Technology",
+      "Machine intelligence",
+      ""
+    ],
+    [
+      "Machine intelligence",
+      "Computer science",
+      ""
+    ],
+    [
+      "Machine intelligence",
+      "Deep learning",
+      ""
+    ],
+    [
+      "Machine intelligence",
+      "Pattern recognition",
+      ""
+    ],
+    [
+      "Machine intelligence",
+      "Neurons (artificial)",
+      ""
+    ],
+    [
+      "Machine intelligence",
+      "Human–computer symbiosis",
+      ""
+    ],
+    [
+      "Technology",
+      "Alignment",
+      ""
+    ],
+    [
+      "Alignment",
+      "Ethics",
+      ""
+    ],
+    [
+      "Alignment",
+      "Agency",
+      ""
+    ],
+    [
+      "Alignment",
+      "Feedback loops",
+      ""
+    ],
+    [
+      "Technology",
+      "Interpretability",
+      ""
+    ],
+    [
+      "Interpretability",
+      "Pattern recognition",
+      ""
+    ],
+    [
+      "Interpretability",
+      "Deep learning",
+      ""
+    ],
+    [
+      "Technology",
+      "Evaluation",
+      ""
+    ],
+    [
+      "Evaluation",
+      "Proof & verification",
+      ""
+    ],
+    [
+      "Evaluation",
+      "Research",
+      ""
+    ],
+    [
+      "Technology",
+      "AI & mathematics",
+      ""
+    ],
+    [
+      "AI & mathematics",
+      "Riemann hypothesis",
+      ""
+    ],
+    [
+      "AI & mathematics",
+      "P vs NP",
+      ""
+    ],
+    [
+      "AI & mathematics",
+      "Hard problems",
+      ""
+    ],
+    [
+      "AI & mathematics",
+      "Levent Alpöge",
+      ""
+    ],
+    [
+      "AI & mathematics",
+      "Proof & verification",
+      ""
+    ],
+    [
+      "AI & mathematics",
+      "Pure maths",
+      ""
+    ],
+    [
+      "Mathematics",
+      "Proof & verification",
+      ""
+    ],
+    [
+      "Proof & verification",
+      "Theoretical CS",
+      ""
+    ],
+    [
+      "Proof & verification",
+      "Pure maths",
+      ""
+    ],
+    [
+      "Proof & verification",
+      "Riemann hypothesis",
+      ""
+    ],
+    [
+      "Technology",
+      "Ilya Sutskever",
+      ""
+    ],
+    [
+      "Ilya Sutskever",
+      "AI safety",
+      ""
+    ],
+    [
+      "Ilya Sutskever",
+      "AGI",
+      ""
+    ],
+    [
+      "Ilya Sutskever",
+      "Research",
+      ""
+    ],
+    [
+      "Ilya Sutskever",
+      "Deep learning",
+      ""
+    ],
+    [
+      "Technology",
+      "Levent Alpöge",
+      ""
+    ],
+    [
+      "Levent Alpöge",
+      "Research",
+      ""
+    ],
+    [
+      "Levent Alpöge",
+      "Algebraic geometry",
+      ""
+    ],
+    [
+      "Levent Alpöge",
+      "Pure maths",
+      ""
+    ],
+    [
+      "Riemann hypothesis",
+      "AI development",
+      "AI-assisted mathematical discovery and proof"
+    ],
+    [
+      "P vs NP",
+      "AI development",
+      "Computational limits and the ambitions of machine intelligence"
+    ],
+    [
+      "Philosophy & society",
+      "Accelerationism",
+      ""
+    ],
+    [
+      "Accelerationism",
+      "Stagnation",
+      ""
+    ],
+    [
+      "Accelerationism",
+      "Technology",
+      ""
+    ],
+    [
+      "Accelerationism",
+      "Critical theory",
+      ""
+    ],
+    [
+      "Philosophy & society",
+      "Stagnation",
+      ""
+    ],
+    [
+      "Stagnation",
+      "History",
+      ""
+    ],
+    [
+      "Stagnation",
+      "Economics",
+      ""
+    ],
+    [
+      "Stagnation",
+      "Technocracy",
+      ""
+    ],
+    [
+      "Stagnation",
+      "Creating something big",
+      ""
+    ],
+    [
+      "Effective altruism",
+      "Ethics",
+      ""
+    ],
+    [
+      "Philosophy & society",
+      "Modernity",
+      ""
+    ],
+    [
+      "Modernity",
+      "Social class",
+      ""
+    ],
+    [
+      "Modernity",
+      "Alienation",
+      ""
+    ],
+    [
+      "Modernity",
+      "Art",
+      ""
+    ],
+    [
+      "Modernity",
+      "Fashion as a window to society",
+      ""
+    ],
+    [
+      "Art & cinema",
+      "Impressionism",
+      ""
+    ],
+    [
+      "Impressionism",
+      "Pierre-Auguste Renoir",
+      ""
+    ],
+    [
+      "Impressionism",
+      "Colour",
+      ""
+    ],
+    [
+      "Impressionism",
+      "Attention",
+      ""
+    ],
+    [
+      "Art & cinema",
+      "Fauvism",
+      ""
+    ],
+    [
+      "Fauvism",
+      "Henri Matisse",
+      ""
+    ],
+    [
+      "Fauvism",
+      "Colour",
+      ""
+    ],
+    [
+      "Art & cinema",
+      "Expressionism",
+      ""
+    ],
+    [
+      "Expressionism",
+      "Ernst Ludwig Kirchner",
+      ""
+    ],
+    [
+      "Expressionism",
+      "Edvard Munch",
+      ""
+    ],
+    [
+      "Expressionism",
+      "Embodiment",
+      ""
+    ],
+    [
+      "Expressionism",
+      "Visceral poetry",
+      ""
+    ],
+    [
+      "Art & cinema",
+      "Abstract expressionism",
+      ""
+    ],
+    [
+      "Abstract expressionism",
+      "Mark Rothko",
+      ""
+    ],
+    [
+      "Abstract expressionism",
+      "Barnett Newman",
+      ""
+    ],
+    [
+      "Abstract expressionism",
+      "The sublime",
+      ""
+    ],
+    [
+      "Abstract expressionism",
+      "Abstraction",
+      ""
+    ],
+    [
+      "Art & cinema",
+      "Colour field painting",
+      ""
+    ],
+    [
+      "Colour field painting",
+      "Mark Rothko",
+      ""
+    ],
+    [
+      "Colour field painting",
+      "Barnett Newman",
+      ""
+    ],
+    [
+      "Colour field painting",
+      "Colour",
+      ""
+    ],
+    [
+      "Colour field painting",
+      "Contemplation",
+      ""
+    ],
+    [
+      "Art & cinema",
+      "Spiritual abstraction",
+      ""
+    ],
+    [
+      "Spiritual abstraction",
+      "Hilma af Klint",
+      ""
+    ],
+    [
+      "Spiritual abstraction",
+      "Abstraction",
+      ""
+    ],
+    [
+      "Spiritual abstraction",
+      "Meaning",
+      ""
+    ],
+    [
+      "Spiritual abstraction",
+      "Contemplation",
+      ""
+    ],
+    [
+      "Art & cinema",
+      "Symbolism",
+      ""
+    ],
+    [
+      "Symbolism",
+      "Odilon Redon",
+      ""
+    ],
+    [
+      "Symbolism",
+      "George Minne",
+      ""
+    ],
+    [
+      "Symbolism",
+      "Myths",
+      ""
+    ],
+    [
+      "Symbolism",
+      "Charles Baudelaire",
+      ""
+    ],
+    [
+      "Art & cinema",
+      "Romanticism",
+      ""
+    ],
+    [
+      "Romanticism",
+      "Caspar David Friedrich",
+      ""
+    ],
+    [
+      "Romanticism",
+      "The sublime",
+      ""
+    ],
+    [
+      "Romanticism",
+      "Contemplation",
+      ""
+    ],
+    [
+      "Art & cinema",
+      "Academic painting",
+      ""
+    ],
+    [
+      "Academic painting",
+      "William Bouguereau",
+      ""
+    ],
+    [
+      "Academic painting",
+      "Classics",
+      ""
+    ],
+    [
+      "Art & cinema",
+      "History painting",
+      ""
+    ],
+    [
+      "History painting",
+      "Jan Matejko",
+      ""
+    ],
+    [
+      "History painting",
+      "History",
+      ""
+    ],
+    [
+      "History painting",
+      "Great narratives",
+      ""
+    ],
+    [
+      "Art & cinema",
+      "Renaissance",
+      ""
+    ],
+    [
+      "Renaissance",
+      "Michelangelo",
+      ""
+    ],
+    [
+      "Renaissance",
+      "Beauty",
+      ""
+    ],
+    [
+      "Renaissance",
+      "Embodiment",
+      ""
+    ],
+    [
+      "Art & cinema",
+      "Nouveau réalisme",
+      ""
+    ],
+    [
+      "Nouveau réalisme",
+      "Yves Klein",
+      ""
+    ],
+    [
+      "Nouveau réalisme",
+      "Objects as a concept",
+      ""
+    ],
+    [
+      "Nouveau réalisme",
+      "Art",
+      ""
+    ],
+    [
+      "Surrealism",
+      "Salvador Dalí",
+      ""
+    ],
+    [
+      "Surrealism",
+      "René Magritte",
+      ""
+    ],
+    [
+      "Surrealism",
+      "Odilon Redon",
+      ""
+    ],
+    [
+      "Surrealism",
+      "Myths",
+      ""
+    ],
+    [
+      "Surrealism",
+      "Absurd worlds",
+      ""
+    ],
+    [
+      "Music",
+      "The Strokes",
+      ""
+    ],
+    [
+      "The Strokes",
+      "Indie rock",
+      ""
+    ],
+    [
+      "The Strokes",
+      "Rock",
+      ""
+    ],
+    [
+      "The Strokes",
+      "Alternative rock",
+      ""
+    ],
+    [
+      "Music",
+      "Geese",
+      ""
+    ],
+    [
+      "Geese",
+      "Indie rock",
+      ""
+    ],
+    [
+      "Geese",
+      "Rock",
+      ""
+    ],
+    [
+      "Music",
+      "Mitski",
+      ""
+    ],
+    [
+      "Mitski",
+      "Indie",
+      ""
+    ],
+    [
+      "Mitski",
+      "Alternative rock",
+      ""
+    ],
+    [
+      "Mitski",
+      "Desire",
+      ""
+    ],
+    [
+      "Mitski",
+      "Alienation",
+      ""
+    ],
+    [
+      "Music",
+      "Rap as poetry",
+      ""
+    ],
+    [
+      "Rap as poetry",
+      "Poetry",
+      ""
+    ],
+    [
+      "Rap as poetry",
+      "Language & meaning",
+      ""
+    ],
+    [
+      "Rap as poetry",
+      "Visceral poetry",
+      ""
+    ],
+    [
+      "Rap as poetry",
+      "Social class",
+      ""
+    ],
+    [
+      "Music",
+      "Dream pop",
+      ""
+    ],
+    [
+      "Dream pop",
+      "Cocteau Twins",
+      ""
+    ],
+    [
+      "Dream pop",
+      "Lana Del Rey",
+      ""
+    ],
+    [
+      "Dream pop",
+      "Indie",
+      ""
+    ],
+    [
+      "Dream pop",
+      "Embodiment",
+      ""
+    ],
+    [
+      "Lana Del Rey",
+      "Poetry",
+      ""
+    ],
+    [
+      "Lana Del Rey",
+      "Desire",
+      ""
+    ],
+    [
+      "Lana Del Rey",
+      "Cinema",
+      ""
+    ],
+    [
+      "Lana Del Rey",
+      "Indie",
+      ""
+    ],
+    [
+      "Lorde",
+      "Indie",
+      ""
+    ],
+    [
+      "Lorde",
+      "Identity",
+      ""
+    ],
+    [
+      "Lorde",
+      "Poetry",
+      ""
+    ],
+    [
+      "Cocteau Twins",
+      "Language & meaning",
+      ""
+    ],
+    [
+      "Cocteau Twins",
+      "Visceral poetry",
+      ""
     ]
   ]
 }
