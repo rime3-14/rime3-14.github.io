@@ -2090,6 +2090,18 @@
       "id": "Songwriting",
       "label": "Songwriting",
       "group": 8
+    },
+    {
+      "id": "Greatness",
+      "label": "Greatness",
+      "group": 5,
+      "note": "The scale of a life, a refusal, an ideal, or a story that outlives its protagonist."
+    },
+    {
+      "id": "Holiness",
+      "label": "Holiness",
+      "group": 5,
+      "note": "The sacred, devotion, and moral conviction: a thematic thread through these figures."
     }
   ],
   "edges": [
@@ -6857,6 +6869,81 @@
       "Songwriting",
       "Cameron Winter",
       ""
+    ],
+    [
+      "Myths & figures",
+      "Antigone",
+      "a thematic association"
+    ],
+    [
+      "Myths & figures",
+      "Greatness",
+      "a thematic association"
+    ],
+    [
+      "Myths & figures",
+      "Holiness",
+      "a thematic association"
+    ],
+    [
+      "Antigone",
+      "Greatness",
+      "a thematic association"
+    ],
+    [
+      "Antigone",
+      "Great figures",
+      "a thematic association"
+    ],
+    [
+      "Antigone",
+      "Holiness",
+      "a thematic association"
+    ],
+    [
+      "Antigone",
+      "Sainthood",
+      "a thematic association"
+    ],
+    [
+      "Jeanne d’Arc",
+      "Greatness",
+      "a thematic association"
+    ],
+    [
+      "Jeanne d’Arc",
+      "Great figures",
+      "a thematic association"
+    ],
+    [
+      "Jeanne d’Arc",
+      "Holiness",
+      "a thematic association"
+    ],
+    [
+      "Achilles",
+      "Greatness",
+      "a thematic association"
+    ],
+    [
+      "Greatness",
+      "Glory",
+      "a thematic association"
+    ],
+    [
+      "Greatness",
+      "Great figures",
+      "a thematic association"
+    ],
+    [
+      "Holiness",
+      "Sainthood",
+      "a thematic association"
+    ],
+    [
+      "Holiness",
+      "Saints",
+      "a thematic association"
     ]
   ]
 }
