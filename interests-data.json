@@ -1998,6 +1998,98 @@
       "id": "Dream pop",
       "label": "Dream pop",
       "group": 8
+    },
+    {
+      "id": "Cameron Winter",
+      "label": "Cameron Winter",
+      "group": 8,
+      "note": "Geese’s frontman, and a solo voice of his own: piano, unusual phrasing, and songs that unfold in their own time."
+    },
+    {
+      "id": "Ethel Cain",
+      "label": "Ethel Cain",
+      "group": 8,
+      "note": "Atmosphere, intimate storytelling, and unsettling American landscapes."
+    },
+    {
+      "id": "Radiohead",
+      "label": "Radiohead",
+      "group": 8
+    },
+    {
+      "id": "Alvvays",
+      "label": "Alvvays",
+      "group": 8
+    },
+    {
+      "id": "Billy Joel",
+      "label": "Billy Joel",
+      "group": 8
+    },
+    {
+      "id": "Charli xcx",
+      "label": "Charli xcx",
+      "group": 8
+    },
+    {
+      "id": "Chris Isaak",
+      "label": "Chris Isaak",
+      "group": 8
+    },
+    {
+      "id": "Fontaines D.C.",
+      "label": "Fontaines D.C.",
+      "group": 8
+    },
+    {
+      "id": "Loyle Carner",
+      "label": "Loyle Carner",
+      "group": 8
+    },
+    {
+      "id": "Hozier",
+      "label": "Hozier",
+      "group": 8
+    },
+    {
+      "id": "MGMT",
+      "label": "MGMT",
+      "group": 8
+    },
+    {
+      "id": "Indie pop",
+      "label": "Indie pop",
+      "group": 8
+    },
+    {
+      "id": "Electronic pop",
+      "label": "Electronic pop",
+      "group": 8
+    },
+    {
+      "id": "Art rock",
+      "label": "Art rock",
+      "group": 8
+    },
+    {
+      "id": "Post-punk",
+      "label": "Post-punk",
+      "group": 8
+    },
+    {
+      "id": "Folk & soul",
+      "label": "Folk & soul",
+      "group": 8
+    },
+    {
+      "id": "Psychedelia",
+      "label": "Psychedelia",
+      "group": 8
+    },
+    {
+      "id": "Songwriting",
+      "label": "Songwriting",
+      "group": 8
     }
   ],
   "edges": [
@@ -6389,6 +6481,381 @@
     [
       "Cocteau Twins",
       "Visceral poetry",
+      ""
+    ],
+    [
+      "Cameron Winter",
+      "Music",
+      ""
+    ],
+    [
+      "Cameron Winter",
+      "Geese",
+      ""
+    ],
+    [
+      "Cameron Winter",
+      "Indie",
+      ""
+    ],
+    [
+      "Cameron Winter",
+      "Poetry",
+      ""
+    ],
+    [
+      "Cameron Winter",
+      "Visceral poetry",
+      ""
+    ],
+    [
+      "Ethel Cain",
+      "Music",
+      ""
+    ],
+    [
+      "Ethel Cain",
+      "Dream pop",
+      ""
+    ],
+    [
+      "Ethel Cain",
+      "Alternative rock",
+      ""
+    ],
+    [
+      "Ethel Cain",
+      "Great narratives",
+      ""
+    ],
+    [
+      "Ethel Cain",
+      "Disturbing themes",
+      ""
+    ],
+    [
+      "Ethel Cain",
+      "Cinema",
+      ""
+    ],
+    [
+      "Radiohead",
+      "Music",
+      ""
+    ],
+    [
+      "Radiohead",
+      "Alternative rock",
+      ""
+    ],
+    [
+      "Radiohead",
+      "Art rock",
+      ""
+    ],
+    [
+      "Radiohead",
+      "Alienation",
+      ""
+    ],
+    [
+      "Radiohead",
+      "Technology",
+      ""
+    ],
+    [
+      "Alvvays",
+      "Music",
+      ""
+    ],
+    [
+      "Alvvays",
+      "Indie pop",
+      ""
+    ],
+    [
+      "Alvvays",
+      "Dream pop",
+      ""
+    ],
+    [
+      "Alvvays",
+      "Indie rock",
+      ""
+    ],
+    [
+      "Billy Joel",
+      "Music",
+      ""
+    ],
+    [
+      "Billy Joel",
+      "Songwriting",
+      ""
+    ],
+    [
+      "Billy Joel",
+      "Rock",
+      ""
+    ],
+    [
+      "Billy Joel",
+      "Memory",
+      ""
+    ],
+    [
+      "Charli xcx",
+      "Music",
+      ""
+    ],
+    [
+      "Charli xcx",
+      "Electronic pop",
+      ""
+    ],
+    [
+      "Charli xcx",
+      "Techno parties",
+      ""
+    ],
+    [
+      "Charli xcx",
+      "Fashion",
+      ""
+    ],
+    [
+      "Chris Isaak",
+      "Music",
+      ""
+    ],
+    [
+      "Chris Isaak",
+      "Rock",
+      ""
+    ],
+    [
+      "Chris Isaak",
+      "Desire",
+      ""
+    ],
+    [
+      "Chris Isaak",
+      "Cinema",
+      ""
+    ],
+    [
+      "Fontaines D.C.",
+      "Music",
+      ""
+    ],
+    [
+      "Fontaines D.C.",
+      "Post-punk",
+      ""
+    ],
+    [
+      "Fontaines D.C.",
+      "Poetry",
+      ""
+    ],
+    [
+      "Fontaines D.C.",
+      "Identity",
+      ""
+    ],
+    [
+      "Loyle Carner",
+      "Music",
+      ""
+    ],
+    [
+      "Loyle Carner",
+      "Rap as poetry",
+      ""
+    ],
+    [
+      "Loyle Carner",
+      "Memory",
+      ""
+    ],
+    [
+      "Loyle Carner",
+      "Identity",
+      ""
+    ],
+    [
+      "Hozier",
+      "Music",
+      ""
+    ],
+    [
+      "Hozier",
+      "Folk & soul",
+      ""
+    ],
+    [
+      "Hozier",
+      "Poetry",
+      ""
+    ],
+    [
+      "Hozier",
+      "Myths",
+      ""
+    ],
+    [
+      "Hozier",
+      "Desire",
+      ""
+    ],
+    [
+      "MGMT",
+      "Music",
+      ""
+    ],
+    [
+      "MGMT",
+      "Psychedelia",
+      ""
+    ],
+    [
+      "MGMT",
+      "Electronic pop",
+      ""
+    ],
+    [
+      "MGMT",
+      "Indie",
+      ""
+    ],
+    [
+      "Indie pop",
+      "Music",
+      ""
+    ],
+    [
+      "Indie pop",
+      "Indie",
+      ""
+    ],
+    [
+      "Indie pop",
+      "Dream pop",
+      ""
+    ],
+    [
+      "Indie pop",
+      "Lorde",
+      ""
+    ],
+    [
+      "Indie pop",
+      "Mitski",
+      ""
+    ],
+    [
+      "Electronic pop",
+      "Music",
+      ""
+    ],
+    [
+      "Electronic pop",
+      "Lorde",
+      ""
+    ],
+    [
+      "Art rock",
+      "Music",
+      ""
+    ],
+    [
+      "Art rock",
+      "Rock",
+      ""
+    ],
+    [
+      "Art rock",
+      "Geese",
+      ""
+    ],
+    [
+      "Post-punk",
+      "Music",
+      ""
+    ],
+    [
+      "Post-punk",
+      "Alternative rock",
+      ""
+    ],
+    [
+      "Post-punk",
+      "The Strokes",
+      ""
+    ],
+    [
+      "Folk & soul",
+      "Music",
+      ""
+    ],
+    [
+      "Folk & soul",
+      "Songwriting",
+      ""
+    ],
+    [
+      "Folk & soul",
+      "Poetry",
+      ""
+    ],
+    [
+      "Psychedelia",
+      "Music",
+      ""
+    ],
+    [
+      "Psychedelia",
+      "Tame Impala",
+      ""
+    ],
+    [
+      "Psychedelia",
+      "Rock",
+      ""
+    ],
+    [
+      "Psychedelia",
+      "Colour",
+      ""
+    ],
+    [
+      "Songwriting",
+      "Music",
+      ""
+    ],
+    [
+      "Songwriting",
+      "Poetry",
+      ""
+    ],
+    [
+      "Songwriting",
+      "Writing",
+      ""
+    ],
+    [
+      "Songwriting",
+      "Lana Del Rey",
+      ""
+    ],
+    [
+      "Songwriting",
+      "Mitski",
+      ""
+    ],
+    [
+      "Songwriting",
+      "Cameron Winter",
       ""
     ]
   ]

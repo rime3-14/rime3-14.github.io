@@ -9,8 +9,17 @@ function selectTab(selected) {
   }
 }
 
+function restoreTab() {
+  selectTab(tabs.find(tab => tab.getAttribute('aria-controls') === location.hash.slice(1)) || tabs[0]);
+}
+restoreTab();
+window.addEventListener('hashchange', restoreTab);
+
 tabs.forEach((tab, index) => {
-  tab.addEventListener('click', () => selectTab(tab));
+  tab.addEventListener('click', () => {
+    selectTab(tab);
+    history.replaceState(null, '', '#' + tab.getAttribute('aria-controls'));
+  });
   tab.addEventListener('keydown', event => {
     let next;
     if (event.key === 'ArrowRight') next = (index + 1) % tabs.length;

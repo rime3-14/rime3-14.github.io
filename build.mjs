@@ -50,7 +50,7 @@ for (const [slug,[title,body,description,script]] of Object.entries(pages)) {
 }
 for (const essay of content.essays) {
  if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(essay.slug) || essay.slug === 'index') throw new Error('Invalid essay slug');
- const body = `<article class="essay-body"><a class="back" href="./">All essays</a><h1>${esc(essay.title)}</h1><time datetime="${esc(essay.date)}">${esc(essay.date)}</time>${essay.paragraphs.map(p=>`<p>${esc(p)}</p>`).join('')}</article>`;
+ const body = `<article class="essay-body"><a class="back" href="./#my-essays">Essays by me</a><h1>${esc(essay.title)}</h1><time datetime="${esc(essay.date)}">Published ${esc(essay.date)}</time>${essay.paragraphs.map(p=>`<p>${esc(p).replace(/\n/g,'<br>')}</p>`).join('')}</article>`;
  await writeFile(new URL(`essays/${essay.slug}.html`,import.meta.url),page('essays',essay.title,body,essay.summary || essay.title));
 }
 await mkdir(new URL('fun/',import.meta.url),{recursive:true});

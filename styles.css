@@ -53,7 +53,7 @@ footer a[aria-current=page] { color:var(--accent); text-decoration:underline; te
 time { font-size:.875rem; color:var(--muted); }
 .essay-body { max-width:680px; padding:50px 0 80px; }
 .essay-body h1 { margin:30px 0 20px; }
-.essay-body p { font:1.1875rem/1.9 Georgia,serif; margin-top:28px; }
+.essay-body p { font:1.0625rem/1.85 'IBM Plex Sans',Arial,sans-serif; margin-top:28px; }
 .art { --paper:#fff; --accent:#59594d; }
 .art .shell { max-width:1280px; }
 .art-heading { display:flex; justify-content:space-between; align-items:baseline; gap:20px; padding:42px 0 40px; }

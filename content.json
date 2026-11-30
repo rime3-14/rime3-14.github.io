@@ -114,7 +114,47 @@
       "source": "https://wwnorton.co.uk/books/9780393356250-the-odyssey-4709fc56-cc27-49d3-90f5-4934b58a885c"
     }
   ],
-  "essays": [],
+  "essays": [
+    {
+      "title": "I Write Badly And I’m Okay With It",
+      "slug": "i-write-badly-and-im-okay-with-it",
+      "date": "2026-11-30",
+      "paragraphs": [
+        "My writing has nothing elegant in it, it’s direct and unrefined. It’s not beautiful nor tasteful. It’s not sophisticated nor researched.",
+        "I fully admit to being a snob. It’s the only thing I have, I am the annoying person at the party or the gathering that’s arguing about music and literature. About how not all art is equal and ‘let people enjoy things’ has done irreparable damage to society as a whole. I am a puritarian and frankly a pretentious person.",
+        "It therefore was very hard for me to admit to my utmost mediocrity in writing. I can’t write beautiful poems, or interesting pieces, or anything that can extricate a fragment of emotion and introspection. My writing is simple, bad, unpolished. But well, intelligibility is the only rule of the English language. And I use my writing as a vector for my beliefs and thoughts. Almost as a tool.",
+        "A friend once suggested - seeing my apparent dismay at my absolute inability to gather my raw thoughts, points and beliefs into a ‘well-crafted’ piece of writing - that i use my preferred ai agent to help with the structuring; see since i would come up with the ideas, the ‘essence’ of the writing, it wouldn’t be cheating, right?\nI found myself absolutely appalled by that suggestion, I had a luddite-like rejection of ai-use at that allusion. And this, coming from a technical, heavy ai-user, sf-adjascent-enthusiast.\nThe technology intrigues and interests me greatly - and that’s an euphemism.\nBut the idea of feeding my raw, ugly, unstructured, objectively bad writing to an LLM and getting back a perfectly polished, polite and digestible piece of writing is abhorrent. And I can’t stand it.\nThat’s precisely why, you -dear reader- are reading this amateurish, clumsily worded and frankly incoherent piece.",
+        "I believe that my words need an exit path from the confines of my brain, and no matter how sloppy any of my writing is, it accomplishes its role of letting my thoughts out for a little walk, for some fresh air and movement outside of me, after which we’re both doing a little better, them more free and me more freed. Or was it the opposite?"
+      ]
+    },
+    {
+      "title": "One",
+      "slug": "one",
+      "date": "2026-11-30",
+      "paragraphs": [
+        "I have always been very attached to the number One.",
+        "Intrigued, fascinated.",
+        "The number One is very special.",
+        "it's a non-prime without which the primes would not exist,\nit's the number of ways nothingness can be arranged,\nit's a special case,\nit's the multiplicative identity,\nits own reciprocal,\na perfect square,\ncube;\nits binary, decimal, hexadecimal and every other representation are the same in itself;\nit bridges addition and multiplication,\nit’s the universal companion,\nit's the starting point of the roots of unity,\nit’s a beginning,\nopening pascal, catalan, and fibonacci twice,\nit’s a destination\nwith collatz, every point falls to One\nand finally it's certainty: a probability of 1 is certain.",
+        "To finish, a little haiku :",
+        "the least prime of all\na certain end once reached?\nand most of the rest"
+      ]
+    },
+    {
+      "title": "Why are all sad songs about love?",
+      "slug": "why-are-all-sad-songs-about-love",
+      "date": "2026-11-30",
+      "paragraphs": [
+        "Why are all sad songs about love? Where are the sad songs about not finding an internship? Where are the sad songs about feeling -and being- alienated from your humanity through work? Where are the sad songs about struggling financially in a shifting world where your job prospect could get fully automated in two weeks’ time?",
+        "That was my cry for help to my friends, hey- are you seeing this? is it just me? please see me as a human being and respond! please validate my fears and pains! I am not missing some fundamental part of being human right? you would tell me if i was, would you?",
+        "In reality it was never about the frustration of my personal life issues, of my agonies and pains. they inhabit another side of my thoughts.",
+        "I am missing something fundamental from the human experience. And I have always felt lost and confused about it. Like a little girl wondering why she still wasn’t part of that friend group even after crafting her personality to be lovely, even after learning all of their mannerisms and mimicking their acts, clothes and interests. Why am I still out? Why am I not part of this great thing that’s happening? Hey, please let me in! I will be so good at being one of you. I have practiced and planned so much, I know i would be good if you just let me.",
+        "Why is Love this great thing? Every poet, writer, artist is consumed by love and loss of love and falling in love and living with love and searching for love and the pains of love and longing for love. What is wrong with me ?",
+        "Very often I feel that there was this essential event that every person on earth was present for, and that’s where they got their human qualities, and I wasn't there, I missed it because nobody told me. And I’m walking around with this missing chunk of human that castrates my ability to understand human relationships and puts an obstacle between me and feeling human.\nand I am so lost and confused, I keep trying to understand and keep up with everyone but I can only see a few fleeting sights from the fog encompassing my surroundings. I try to keep up and be part of it, but it all is so unintelligible and vague from where I stand.",
+        "Sometimes I pretend that love is something that disgusts me, because it’s easier to explain. I am not disgusted or repelled by love truly. I am indeed terrified of losing my independence and sense of self. But the main reason I tend to say that is because the truth would alienate me even more. I just don’t understand why Love is such a big thing. Perhaps it’s solely because I have never -romantically- loved or been loved. I have never even had a strong crush or “situationship”, I am so completely convinced that nobody would be romantically interested in me-ever, that the thought of it never even enters my brain.\nI want to understand. Please let me in, give me the chunk of humanity that I've been missing!"
+      ]
+    }
+  ],
   "art": [
     {
       "title": "The Swan, No. 1",
