@@ -162,11 +162,6 @@
       "language": "fr",
       "blocks": [
         {
-          "type": "heading",
-          "text": "Introduction",
-          "level": 2
-        },
-        {
           "type": "paragraph",
           "text": "Au cours de mon parcours j’ai été amenée à évoluer dans des milieux sociaux, culturels et géographiques vastement différents. D’un environnement à un autre, j’ai souvent été frappée par le fait que certaines manières de parler, de se comporter ou de se présenter socialement étaient naturellement valorisées, tandis que d’autres étaient perçues comme moins légitimes. Ces expériences m’ont progressivement amenée à m’interroger sur ce que l’on désigne communément comme la “personnalité”, dans quelle mesure celle-ci relève-t-elle réellement de caractéristiques individuelles, et dans quelle mesure est-elle façonnée par les normes et les attentes sociales qui structurent notre environnement ?"
         },
@@ -198,7 +193,8 @@
         },
         {
           "type": "subheading",
-          "text": "Les plateformes numériques comme espaces structurés de concurrence pour la visibilité."
+          "text": "Les plateformes numériques comme espaces structurés de concurrence pour la visibilité.",
+          "accent": true
         },
         {
           "type": "paragraph",
@@ -246,7 +242,8 @@
         },
         {
           "type": "subheading",
-          "text": "Les réseaux sociaux constituent-ils réellement un seul champ au sens de Bourdieu ?"
+          "text": "Les réseaux sociaux constituent-ils réellement un seul champ au sens de Bourdieu ?",
+          "accent": true
         },
         {
           "type": "paragraph",
@@ -262,8 +259,9 @@
           "level": 3
         },
         {
-          "type": "paragraph",
-          "text": "La maîtrise des codes de visibilité et les inégalités de présentation de soi."
+          "type": "subheading",
+          "text": "La maîtrise des codes de visibilité et les inégalités de présentation de soi.",
+          "accent": true
         },
         {
           "type": "paragraph",
@@ -304,7 +302,8 @@
         },
         {
           "type": "subheading",
-          "text": "Le feed comme expression contemporaine du goût et de l'appartenance sociale."
+          "text": "Le feed comme expression contemporaine du goût et de l'appartenance sociale.",
+          "accent": true
         },
         {
           "type": "paragraph",
@@ -348,7 +347,8 @@
         },
         {
           "type": "subheading",
-          "text": "Entre distinction et imitation : le paradoxe de l'individualisation de masse"
+          "text": "Entre distinction et imitation : le paradoxe de l'individualisation de masse",
+          "accent": true
         },
         {
           "type": "paragraph",
@@ -381,7 +381,8 @@
         },
         {
           "type": "subheading",
-          "text": "Autocensure, sentiment d'illégitimité et intériorisation des normes de visibilité."
+          "text": "Autocensure, sentiment d'illégitimité et intériorisation des normes de visibilité.",
+          "accent": true
         },
         {
           "type": "paragraph",
@@ -401,7 +402,8 @@
         },
         {
           "type": "subheading",
-          "text": "transition"
+          "text": "transition",
+          "accent": true
         },
         {
           "type": "paragraph",
@@ -435,7 +437,8 @@
         },
         {
           "type": "subheading",
-          "text": "Likes, abonnés et métriques : vers un capital symbolique mesurable ?"
+          "text": "Likes, abonnés et métriques : vers un capital symbolique mesurable ?",
+          "accent": true
         },
         {
           "type": "paragraph",
@@ -456,7 +459,8 @@
         },
         {
           "type": "subheading",
-          "text": "Authenticité vs performance sociale et construction identitaire."
+          "text": "Authenticité vs performance sociale et construction identitaire.",
+          "accent": true
         },
         {
           "type": "paragraph",
@@ -480,7 +484,8 @@
         },
         {
           "type": "subheading",
-          "text": "L'entrepreneuriat de soi"
+          "text": "L'entrepreneuriat de soi",
+          "accent": true
         },
         {
           "type": "paragraph",
@@ -521,7 +526,8 @@
         },
         {
           "type": "subheading",
-          "text": "Capital esthétique, discursif, émotionnel et algorithmique"
+          "text": "Capital esthétique, discursif, émotionnel et algorithmique",
+          "accent": true
         },
         {
           "type": "paragraph",
@@ -529,7 +535,8 @@
         },
         {
           "type": "subheading",
-          "text": "Un débat académique ouvert"
+          "text": "Un débat académique ouvert",
+          "accent": true
         },
         {
           "type": "paragraph",
@@ -541,7 +548,8 @@
         },
         {
           "type": "subheading",
-          "text": "Une typologie exploratoire"
+          "text": "Une typologie exploratoire",
+          "accent": true
         },
         {
           "type": "paragraph",
@@ -574,7 +582,8 @@
         },
         {
           "type": "subheading",
-          "text": "Genre, légitimité de la parole et contraintes différenciées de visibilité."
+          "text": "Genre, légitimité de la parole et contraintes différenciées de visibilité.",
+          "accent": true
         },
         {
           "type": "paragraph",
@@ -586,7 +595,8 @@
         },
         {
           "type": "subheading",
-          "text": "Visibilité sous condition"
+          "text": "Visibilité sous condition",
+          "accent": true
         },
         {
           "type": "paragraph",
@@ -627,7 +637,8 @@
         },
         {
           "type": "subheading",
-          "text": "Quand l'identité devient une ressource économique."
+          "text": "Quand l'identité devient une ressource économique.",
+          "accent": true
         },
         {
           "type": "paragraph",
@@ -651,7 +662,8 @@
         },
         {
           "type": "subheading",
-          "text": "L’identité comme marchandise"
+          "text": "L’identité comme marchandise",
+          "accent": true
         },
         {
           "type": "figure",
@@ -778,31 +790,6 @@
         {
           "type": "paragraph",
           "text": "Helsper, E. (2021). The Digital Disconnect: The Social Determinants of Online Participation. SAGE. Chapitre 1 (pp. 1-30)."
-        },
-        {
-          "type": "heading",
-          "text": "Annexe IA",
-          "level": 2
-        },
-        {
-          "type": "paragraph",
-          "text": "Dans le cadre de ce travail, l'intelligence artificielle a été utilisée comme outil d'assistance, à trois niveaux distincts."
-        },
-        {
-          "type": "paragraph",
-          "text": "- pour aider dans la recherche bibliographique, identifier des pistes d’auteurs et de références utiles. Par exemple, les travaux de Massimo Ragnedda sur le capital numérique et ceux d'Ellen Helsper sur les inégalités d'usages ont été suggérés par l'intelligence artificielle avant d’être lus et vérifiés manuellement."
-        },
-        {
-          "type": "paragraph",
-          "text": "- pour l’organisation du plan et à la cohérence de la structure du travail."
-        },
-        {
-          "type": "paragraph",
-          "text": "- pour proposer des reformulations de certains passages afin d’améliorer leur clarté ou leur fluidité."
-        },
-        {
-          "type": "paragraph",
-          "text": "Cependant, tout le travail d'analyse critique et de mise en perspective théorique a été effectué de manière autonome."
         }
       ]
     }

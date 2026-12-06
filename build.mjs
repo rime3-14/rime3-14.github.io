@@ -56,7 +56,7 @@ for (const essay of content.essays) {
    const level = block.level === 3 ? 3 : 2;
    return `<h${level}>${esc(block.text)}</h${level}>`;
   }
-  if (block.type === 'subheading') return `<p class="essay-subheading"><em>${esc(block.text)}</em></p>`;
+  if (block.type === 'subheading') return `<p class="essay-subheading${block.accent ? ' essay-subheading-accent' : ''}"><em>${esc(block.text)}</em></p>`;
   if (block.type === 'figure') return `<figure class="essay-figure"><img src="${media(block.src)}" alt="${esc(block.alt)}" width="${Number(block.width)}" height="${Number(block.height)}" loading="lazy" decoding="async">${block.caption ? `<figcaption>${esc(block.caption)}</figcaption>` : ''}</figure>`;
   return `<p>${textBlock(block.text)}</p>`;
  }).join('') : essay.paragraphs.map(p=>`<p>${textBlock(p)}</p>`).join('');

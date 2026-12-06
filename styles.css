@@ -57,6 +57,7 @@ time { font-size:.875rem; color:var(--muted); }
 .essay-body h2 { font-size:clamp(1.35rem,3vw,1.7rem); line-height:1.45; margin:56px 0 24px; }
 .essay-body h3 { font:500 1.15rem/1.5 'IBM Plex Sans',Arial,sans-serif; margin:38px 0 20px; }
 .essay-body .essay-subheading { margin-top:24px; }
+.essay-body .essay-subheading-accent { color:#741b47; }
 .essay-figure { margin:36px 0; }
 .essay-figure img { display:block; width:320px; max-width:100%; height:auto; margin:auto; }
 .essay-figure figcaption { margin-top:12px; color:var(--muted); font-size:.8125rem; line-height:1.6; text-align:center; }
