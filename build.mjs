@@ -50,7 +50,17 @@ for (const [slug,[title,body,description,script]] of Object.entries(pages)) {
 }
 for (const essay of content.essays) {
  if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(essay.slug) || essay.slug === 'index') throw new Error('Invalid essay slug');
- const body = `<article class="essay-body"><a class="back" href="./#my-essays">Essays by me</a><h1>${esc(essay.title)}</h1><time datetime="${esc(essay.date)}">Published ${esc(essay.date)}</time>${essay.paragraphs.map(p=>`<p>${esc(p).replace(/\n/g,'<br>')}</p>`).join('')}</article>`;
+ const textBlock = value => esc(value).replace(/\n/g,'<br>');
+ const essayContent = essay.blocks ? essay.blocks.map(block => {
+  if (block.type === 'heading') {
+   const level = block.level === 3 ? 3 : 2;
+   return `<h${level}>${esc(block.text)}</h${level}>`;
+  }
+  if (block.type === 'subheading') return `<p class="essay-subheading"><em>${esc(block.text)}</em></p>`;
+  if (block.type === 'figure') return `<figure class="essay-figure"><img src="${media(block.src)}" alt="${esc(block.alt)}" width="${Number(block.width)}" height="${Number(block.height)}" loading="lazy" decoding="async">${block.caption ? `<figcaption>${esc(block.caption)}</figcaption>` : ''}</figure>`;
+  return `<p>${textBlock(block.text)}</p>`;
+ }).join('') : essay.paragraphs.map(p=>`<p>${textBlock(p)}</p>`).join('');
+ const body = `<article class="essay-body"${essay.language ? ` lang="${esc(essay.language)}"` : ''}><a class="back" href="./#my-essays">Essays by me</a><h1>${esc(essay.title)}</h1><time datetime="${esc(essay.date)}">${esc(essay.dateLabel || `Published ${essay.date}`)}</time>${essayContent}</article>`;
  await writeFile(new URL(`essays/${essay.slug}.html`,import.meta.url),page('essays',essay.title,body,essay.summary || essay.title));
 }
 await mkdir(new URL('fun/',import.meta.url),{recursive:true});
